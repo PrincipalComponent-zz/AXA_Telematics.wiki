@@ -16,5 +16,7 @@ We worked in Python 2.7.5. The code requires the modules of Python's scientific 
 
 `IPython `
 
+The `R` script was test in `R --version 3.1.2`.
+
 
 
