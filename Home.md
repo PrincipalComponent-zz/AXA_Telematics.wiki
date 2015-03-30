@@ -2,7 +2,7 @@
 
 Team:                    **Driving It**
 
-Team members:            Scott H, TheKeymaker, Dr. Gigabit
+Team members:            Scott Hartshorn(Scott H), Janto Oellrich (TheKeymaker), Andrei Varanovich(Dr. Gigabit)
 
 ***
 
