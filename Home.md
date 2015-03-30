@@ -6,4 +6,4 @@ Team members:            Scott H, TheKeymaker, Dr. Gigabit
 
 ***
 
-This Wiki gives a general overview about our approaches in the competition.
+This Wiki gives a general overview over our approaches in the competition.
